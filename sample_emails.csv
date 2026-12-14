@@ -1,0 +1,11 @@
+id,expected_label,subject,body,attachment
+1,Low,Team Standup Notes,"Hi team, here are the notes from today's sprint review. Our next sync is scheduled for Thursday at 10 AM via https://meet.example.com/weekly-sync. Let me know if you have updates.",sprint_notes.pdf
+2,Low,Monthly Library Newsletter,"Hello Reader, check out our new arrivals in science fiction and history this month! Browse the catalog at https://citylibrary.example.org/catalog or visit the front desk.",none
+3,Low,Order Confirmation #48291,"Thank you for shopping with GreenLeaf Books. Your order has been shipped and will arrive by Friday. Track your package anytime on https://greenleafbooks.example.com/orders.",invoice_48291.pdf
+4,Low,Course Completion Certificate,"Congratulations on finishing the Introduction to Python module! You can view and download your certificate from your student portal at https://learn.example.edu/certificates.",certificate.pdf
+5,Low,URGENT: Office AC Maintenance Tonight,"Hi everyone, facilities will shut down the building air conditioning immediately at 6 PM tonight for scheduled filter replacement. Please save your work before leaving.",none
+6,High,URGENT: Your Account Suspended!,"Dear Customer, your account suspended due to unusual login activity. Verify your password and OTP immediately at http://paypa1.com/login to avoid permanent closure.",security_form.html
+7,High,Action Required: Bank KYC Update,"Your bank account will be frozen in 2 hours. Reply with your bank details, ATM PIN, and OTP or click http://192.168.45.12/verify-kyc right now.",kyc_update.exe
+8,High,Final Warning: Prize Claim Expiring,"Congratulations! You won a $500 gift card. Claim immediately before midnight by entering your password at https://bit.ly/3xFakePromo.",claim_details.zip
+9,High,Security Alert: Suspicious Sign-In,"We detected a login from an unknown device. Your account suspended until you confirm your credentials via http://amaz0n-security.example.net/reset immediately.",none
+10,High,IT Helpdesk: Mandatory Password Reset,"Your corporate email expires today. Click https://tinyurl.com/reset-corp-pass and submit your current password and OTP to keep access.",reset_tool.bat
